@@ -19,19 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-Excepción: contenido personal
-
-La licencia MIT de arriba cubre únicamente el CÓDIGO (estructura, componentes,
-estilos y configuración). NO cubre el contenido personal del autor, que sigue
-siendo de su propiedad y no puede reutilizarse sin su permiso:
-
-  - Textos de presentación y "Sobre mí" (biografía, estudios, logros).
-  - Nombre, fotos, avatar e imágenes personales.
-  - Datos de contacto y cuentas (email, LinkedIn, GitHub, Discord, etc.).
-  - Proyectos, certificados y sus capturas e imágenes.
-
-Quien use este código como plantilla debe reemplazar todo ese contenido por el
-suyo propio y mantener el aviso de copyright y de licencia, con crédito al
-repositorio original: https://github.com/Pietro923/portfolio-Pietro

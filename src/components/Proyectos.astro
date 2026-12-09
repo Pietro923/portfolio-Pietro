@@ -34,7 +34,7 @@ const PROJECTS = [
   {
     title: "Empresa Ficticia - Pagina informativa",
     description: "Trabajo final de la materia programacion II. Se utilizo Html, Css, JS y React. Tuvo funciones como ChatBot y un sistema de turnos",
-    link: "#",
+    link: null,
     github: "https://github.com/Pietro923/Programacion",
     image: "/projects/proyecto1.webp",
     tags: [TAGS.Html, TAGS.Css, TAGS.Js, TAGS.React],
@@ -42,7 +42,7 @@ const PROJECTS = [
   {
     title: "Aplicacion del Clima",
     description: "Pagina creada con el objetivo de usar API del clima y probar su funcionamiento. Se utilizo Html, Css y JS",
-    link: "#",
+    link: null,
     github: "https://github.com/Pietro923/api-del-clima",
     image: "/projects/proyecto2.webp",
     tags: [TAGS.Html, TAGS.Css, TAGS.Js],
@@ -64,7 +64,7 @@ const PROJECTS = [
         <div class="flex flex-wrap mt-2">
           <ul class="flex flex-row mb-2 gap-x-2">
             {tags.map((tag) => (
-              <li = {tag.name}>
+              <li>
                 <span class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2`}>
                   <tag.icon class="size-4" />
                   {tag.name}
